@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi, I'm Shasi Bhusan 👋
 
-<!--
-**Bshasi/Bshasi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Data Analyst | Business Analyst  
+📊 Skilled in Excel, SQL, Power BI and Data Visualization  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I am passionate about turning raw data into meaningful business insights.  
+I enjoy analyzing structured datasets, building dashboards, and solving business problems using data.
+
+---
+
+## Skills
+
+- SQL
+- Advanced Excel
+- Power BI
+- Data Visualization
+- Business Analysis
+- Data Analysis
+
+---
+
+## Featured Project
+
+### Amazon Sales Data Analysis
+
+Analyzed 140K+ Amazon sales records using SQL and built an Excel dashboard to visualize:
+
+• Monthly sales trends  
+• Vendor performance  
+• State-wise revenue  
+
+Project Link:  
+https://github.com/Bshasi/amazon-sales-data-analysis
+
+---
+
+## Tools I Use
+
+- SQL
+- Excel
+- Power BI
+- Python
